@@ -7,10 +7,7 @@
             "request": "launch",
             "mainClass": "com.bankingsystem.view.BankingApplication",
             "projectName": "banking-system-core",
-            "preLaunchTask": "Compile Banking System",
-            "env": {
-                "DISPLAY": ":1"
-            }
+            "preLaunchTask": "Compile Banking System"
         }
     ]
 }

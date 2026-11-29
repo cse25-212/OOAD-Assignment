@@ -9,15 +9,11 @@ The domain model, JavaFX view/controller, and JDBC DAOs are separated into `mode
 
 1. Open this folder as the root of your GitHub repository and launch a **Codespace**.
    The dev container installs JDK 25 for the VS Code Java language server, configures the Java debugger and test extensions, and installs JDK 21 as an additional runtime; Maven compiles the project for Java 21.
-   For an existing Codespace, run **Codespaces: Rebuild Container** first to install the desktop feature.
 2. Run the unit tests:
    ```bash
    mvn test
    ```
-3. Open the forwarded **JavaFX desktop** port (6080) in a browser. Select **Connect** in noVNC and enter the desktop password `vscode`.
-4. Launch the JavaFX banking application from **Run and Debug** by selecting **Banking System** and pressing **F5**. Its window appears in the noVNC desktop.
-
-   From a Codespaces terminal, you can also launch it with:
+3. Launch the JavaFX banking application:
    ```bash
    mvn javafx:run
    ```
@@ -27,7 +23,7 @@ The domain model, JavaFX view/controller, and JDBC DAOs are separated into `mode
 
 ### Run from VS Code
 
-The dev container provides a lightweight desktop through noVNC on port 6080. The **Banking System** launch configuration sets `DISPLAY=:1`, so the JavaFX window is shown in that browser desktop rather than on the Codespaces host.
+Open `src/main/java/com/bankingsystem/view/BankingApplication.java` and click **Run** above `main`. This launcher keeps JavaFX's `Application` subclass out of the JVM entry-point class, allowing the Java extension's Maven classpath launch to start the app.
 
 ## Core Model Architecture
 
