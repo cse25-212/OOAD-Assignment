@@ -1,4 +1,4 @@
-package com.bankingsystem.main;
+package com.bankingsystem.view;
 
 import com.bankingsystem.dao.DatabaseInitializer;
 
