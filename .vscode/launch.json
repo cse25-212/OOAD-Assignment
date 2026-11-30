@@ -1,6 +1,14 @@
 {
     "version": "0.2.0",
     "configurations": [
+        
+        {
+            "type": "java",
+            "name": "BankingApplication",
+            "request": "launch",
+            "mainClass": "BankingApplication",
+            "projectName": "banking-system-core"
+        },
         {
             "type": "java",
             "name": "BankingApplication",
