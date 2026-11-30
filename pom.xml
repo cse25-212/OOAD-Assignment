@@ -44,6 +44,18 @@
     </dependencies>
 
     <build>
+        <sourceDirectory>source/main/java</sourceDirectory>
+        <testSourceDirectory>source/test/java</testSourceDirectory>
+        <resources>
+            <resource>
+                <directory>source/main/resources</directory>
+            </resource>
+        </resources>
+        <testResources>
+            <testResource>
+                <directory>source/test/resources</directory>
+            </testResource>
+        </testResources>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
