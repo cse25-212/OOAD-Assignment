@@ -1,4 +1,4 @@
-package com.bankingsystem.view;
+package com.bankingsystem.main;
 
 public class BankingApplication {
     public static void main(String[] args) {

@@ -1,6 +1,7 @@
-package com.bankingsystem.view;
+package com.bankingsystem.main;
 
 import com.bankingsystem.dao.DatabaseInitializer;
+
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
