@@ -6,7 +6,7 @@ import java.sql.SQLException;
 import java.sql.Statement;
 
 /**
- * Manages JDBC connections to the SQLite database for Part B Section 7.
+ * Manages JDBC connections to the SQLite database 
  */
 public final class DatabaseConnection {
     private static String databaseUrl = "jdbc:sqlite:banking_system.db";
