@@ -23,7 +23,7 @@ The domain model, JavaFX view/controller, and JDBC DAOs are separated into `mode
 
 ### Run from VS Code
 
-Open `source/main/java/com/bankingsystem/view/BankingApplication.java` and click **Run** above `main`. This launcher keeps JavaFX's `Application` subclass out of the JVM entry-point class, allowing the Java extension's Maven classpath launch to start the app.
+Open `source/code/java/com/bankingsystem/view/BankingApplication.java` and click **Run** above `main`. This launcher keeps JavaFX's `Application` subclass out of the JVM entry-point class, allowing the Java extension's Maven classpath launch to start the app.
 
 ## Core Model Architecture
 

@@ -44,11 +44,11 @@
     </dependencies>
 
     <build>
-        <sourceDirectory>source/main/java</sourceDirectory>
+        <sourceDirectory>source/code/java</sourceDirectory>
         <testSourceDirectory>source/test/java</testSourceDirectory>
         <resources>
             <resource>
-                <directory>source/main/resources</directory>
+                <directory>source/code/resources</directory>
             </resource>
         </resources>
         <testResources>
